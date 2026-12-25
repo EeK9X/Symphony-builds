@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
-  "notes": "Fixes: Uninstall removes only files Symphony made. Settings, the settings copy and safety copies are handled more carefully when a file is damaged, locked or the disk is full. A hub that gets a new address is found again.",
-  "zip": "Symphony-0.3.2-portable.zip",
-  "sha256": "6f2b6c1e29f7735f3998932fa51582ea4f6076700fc146eaf264649e367545ed"
+  "version": "0.3.3",
+  "notes": "Fixes: a Tapo plug keeps its own row when your router gives it a new address, and the same plug is no longer listed twice. A safety copy checks again that it has the right hub when a hub's address changed.",
+  "zip": "Symphony-0.3.3-portable.zip",
+  "sha256": "9c8fc7c155ce239cca9e863bb113f9cebcc657d5f2f752d54b8f4e11cca1199b"
 }
