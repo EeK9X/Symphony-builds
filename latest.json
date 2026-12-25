@@ -1,6 +1,6 @@
 {
-  "version": "0.3.1",
-  "notes": "Fixes: the Hubs and Lights and plugs tabs show their status line again (how many hubs or devices, the last safety copy, and progress while checking); it was hidden behind the page title in 0.3.0. Tabs, headings and main buttons now use the same Windows 11 font as the rest of the app.",
-  "zip": "Symphony-0.3.1-portable.zip",
-  "sha256": "432c62fb8052844ce0d78c38f2c77d2101b5f36d121f910195703fbf4eb69b26"
+  "version": "0.3.2",
+  "notes": "Fixes: Uninstall removes only files Symphony made. Settings, the settings copy and safety copies are handled more carefully when a file is damaged, locked or the disk is full. A hub that gets a new address is found again.",
+  "zip": "Symphony-0.3.2-portable.zip",
+  "sha256": "6f2b6c1e29f7735f3998932fa51582ea4f6076700fc146eaf264649e367545ed"
 }
