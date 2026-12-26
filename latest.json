@@ -1,6 +1,6 @@
 {
-  "version": "0.3.3",
-  "notes": "Fixes: a Tapo plug keeps its own row when your router gives it a new address, and the same plug is no longer listed twice. A safety copy checks again that it has the right hub when a hub's address changed.",
-  "zip": "Symphony-0.3.3-portable.zip",
-  "sha256": "9c8fc7c155ce239cca9e863bb113f9cebcc657d5f2f752d54b8f4e11cca1199b"
+  "version": "0.3.4",
+  "notes": "Fixes for a folder shared with another program: Symphony leaves that program's files alone, and asks for a folder of its own when its portable.txt is there. Settings that only your settings copy has are kept next to it before the copy is updated.",
+  "zip": "Symphony-0.3.4-portable.zip",
+  "sha256": "b2365e73a2d179bbcb58ed0d9936a6c35fd64ef41b378019e585699f7f7171ad"
 }
