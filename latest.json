@@ -1,0 +1,6 @@
+{
+  "version": "0.3.3-rust.1",
+  "notes": "First Rust preview of Symphony. It does what Symphony 0.3.3 does, starts faster and uses less memory. Tested with stand-in hubs and plugs only.",
+  "zip": "Symphony-Rust-0.3.3-rust.1-portable.zip",
+  "sha256": "53869a657f41010cc82d0d4491c97f88c031f1ec85e8eaf7ccd0fe0204a49af7"
+}
